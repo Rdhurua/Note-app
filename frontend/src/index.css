@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+body{
+     background-color: rgb(1, 1, 17);
+}
+
+ .custom-date-input::-webkit-calendar-picker-indicator {
+    filter: invert(1);
+    cursor: pointer;
+  }
+
+  .custom-input {
+  --input-bg: inherit;
+  background-color: var(--input-bg);
+  color: white;
+}
+
+  input:-webkit-autofill {
+  -webkit-box-shadow: 0 0 0 1000px var(--input-bg) inset !important;
+  -webkit-text-fill-color: white !important;
+  caret-color: white;
+}
+
+/* Optional: remove default autofill transition */
+input:-webkit-autofill {
+  transition: background-color 5000s ease-in-out 0s;
+}
